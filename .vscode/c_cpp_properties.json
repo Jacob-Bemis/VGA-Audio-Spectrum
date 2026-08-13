@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "STM32F407",
+            "includePath": ["${workspaceFolder}/include"],
+            "defines": ["STM32F407xx"],
+            "compilerPath": "/usr/bin/arm-none-eabi-gcc",
+            "intelliSenseMode": "gcc-arm",
+            "cStandard": "c11"
+        }
+    ],
+    "version": 4
+}
